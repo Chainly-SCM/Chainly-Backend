@@ -1,7 +1,7 @@
-﻿<div>
-  <img src="./assets/DevIgnite.png" width="150" align="left" />
-  <img src="./assets/Victories4.png" width="150" align="right" />
-</div>
+<p align="center">
+  <img src="assets/Chainly.png" alt="Chainly Logo" width="180"/>
+</p>
+
 <br>
 <h1 align="center">Chainly - Backend</h1>
 
@@ -165,8 +165,7 @@ To run unit tests for Chainly:
    dotnet test
    ```
 
-<div>
-  <img src="./assets/DevIgnite.png" width="150" align="left" />
-  <img src="./assets/Victories4.png" width="150" align="right" />
-</div>
+<p align="center">
+  <img src="assets/Logo.png" alt="Chainly Logo" width="180"/>
+</p>
 </div>
